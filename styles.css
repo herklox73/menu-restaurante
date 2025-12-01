@@ -1,0 +1,848 @@
+:root {
+  --primary: #8b4513;
+  --primary-dark: #6b3410;
+  --primary-light: #a0522d;
+  --secondary: #d4a574;
+  --accent: #c7924a;
+  --dark: #2c1810;
+  --light-bg: #f8f6f3;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #3e2723 0%, #5d4037 100%);
+  min-height: 100vh;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  padding-top: 70px; /* Espacio para el navbar fijo */
+}
+
+@media (max-width: 991px) {
+  body {
+    padding-top: 60px;
+  }
+}
+
+/* ============================================ */
+/* HEADER */
+/* ============================================ */
+
+.main-header {
+  background: linear-gradient(135deg, var(--dark) 0%, #3e2723 100%);
+  padding: 25px 0;
+  box-shadow: var(--shadow-lg);
+  margin-bottom: 30px;
+  border-bottom: 3px solid var(--secondary);
+}
+
+.main-header h1 {
+  color: white;
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-weight: 800;
+  margin: 0;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.main-header h1 i {
+  margin-right: 10px;
+  font-size: 1.1em;
+}
+
+.main-header p {
+  color: var(--secondary);
+  text-align: center;
+  margin: 8px 0 0 0;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+}
+
+/* ============================================ */
+/* PANEL DE CONTROL */
+/* ============================================ */
+
+.control-panel {
+  background: white;
+  border-radius: 20px;
+  box-shadow: var(--shadow-lg);
+  padding: clamp(20px, 4vw, 30px);
+  margin-bottom: 30px;
+}
+
+/* ============================================ */
+/* NAVEGACIÓN DE SEMANAS */
+/* ============================================ */
+
+.week-navigation {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(139, 69, 19, 0.3);
+}
+
+.week-navigation h3 {
+  color: white;
+  margin: 0;
+  font-weight: 700;
+  text-align: center;
+  font-size: clamp(1.2rem, 3vw, 1.5rem);
+}
+
+.btn-week {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 2px solid white;
+  color: white;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  font-size: clamp(0.85rem, 2vw, 1rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-week:hover {
+  background: white;
+  color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(212, 165, 116, 0.4);
+}
+
+.btn-week i {
+  font-size: 1.2em;
+}
+
+/* ============================================ */
+/* SECCIÓN DE FECHAS */
+/* ============================================ */
+
+.date-section {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 25px;
+  border: 2px solid var(--accent);
+}
+
+.date-section .form-label {
+  color: var(--primary-dark);
+  font-weight: 700;
+  font-size: clamp(0.85rem, 2vw, 0.9rem);
+  margin-bottom: 8px;
+}
+
+.date-input {
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: 600;
+  color: var(--primary-dark);
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.date-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(139, 69, 19, 0.1);
+  outline: none;
+}
+
+.btn-date-auto {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  font-size: clamp(0.85rem, 2vw, 1rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.btn-date-auto:hover {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--dark) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
+}
+
+.date-preview {
+  text-align: center;
+  margin-top: 15px;
+  padding: 12px;
+  background: white;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  color: var(--primary-dark);
+  border: 2px dashed var(--accent);
+  transition: all 0.3s ease;
+}
+
+.date-preview.active {
+  border-style: solid;
+  background: linear-gradient(135deg, #fff9e6 0%, #fffbeb 100%);
+}
+
+/* ============================================ */
+/* BOTONES DE ACCIÓN */
+/* ============================================ */
+
+.action-buttons,
+.firebase-buttons {
+  margin-top: 25px;
+}
+
+.action-buttons .btn,
+.firebase-buttons .btn {
+  font-weight: 600;
+  padding: clamp(12px, 2vw, 14px) clamp(15px, 3vw, 25px);
+  border-radius: 12px;
+  border: none;
+  transition: all 0.3s ease;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+/* Todos los botones con color unificado */
+.btn-pdf-action,
+.btn-clear-action,
+.btn-firebase-save,
+.btn-firebase-load,
+.btn-firebase-delete,
+.btn-firebase-load-all {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+}
+
+.btn-pdf-action:hover,
+.btn-clear-action:hover,
+.btn-firebase-save:hover,
+.btn-firebase-load:hover,
+.btn-firebase-delete:hover,
+.btn-firebase-load-all:hover {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--dark) 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(139, 69, 19, 0.3);
+}
+
+/* ============================================ */
+/* SECCIÓN DE FIREBASE */
+/* ============================================ */
+
+.firebase-buttons {
+  background: linear-gradient(135deg, #fff9e6 0%, #fef3c7 100%);
+  border-radius: 15px;
+  padding: 20px;
+  border: 2px solid var(--accent);
+}
+
+/* ============================================ */
+/* TARJETA DE MENÚ */
+/* ============================================ */
+
+.menu-card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: var(--shadow-lg);
+  padding: clamp(20px, 4vw, 35px);
+}
+
+/* ============================================ */
+/* BOTONES DE AGREGAR COMIDA */
+/* ============================================ */
+
+.add-buttons .btn-meal {
+  background: linear-gradient(135deg, var(--accent) 0%, var(--primary) 100%);
+  color: white;
+  border: none;
+  padding: clamp(14px, 2vw, 16px) clamp(20px, 3vw, 30px);
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.add-buttons .btn-meal:hover {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(199, 146, 74, 0.4);
+}
+
+.add-buttons .btn-meal i {
+  font-size: 1.3em;
+}
+
+/* ============================================ */
+/* SECCIÓN DE COMIDAS */
+/* ============================================ */
+
+.meal-section {
+  background: linear-gradient(135deg, #faf8f5 0%, #f5f1eb 100%);
+  border: 3px solid var(--secondary);
+  border-radius: 20px;
+  padding: clamp(15px, 3vw, 25px);
+  margin-bottom: 30px;
+}
+
+.meal-header {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(139, 69, 19, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.meal-title {
+  font-size: clamp(1.3rem, 3vw, 1.7rem);
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.delete-meal-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: clamp(0.85rem, 2vw, 1rem);
+}
+
+.delete-meal-btn:hover {
+  background: white;
+  color: var(--primary);
+  transform: scale(1.05);
+}
+
+.delete-meal-btn i {
+  font-size: 1.2em;
+}
+
+/* ============================================ */
+/* COLUMNAS DE DÍAS */
+/* ============================================ */
+
+.day-column {
+  background: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 15px;
+  padding: clamp(15px, 3vw, 20px);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.day-column:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-color: var(--secondary);
+}
+
+.day-name {
+  background: linear-gradient(135deg, var(--accent) 0%, var(--primary) 100%);
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 800;
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 3px 10px rgba(139, 69, 19, 0.2);
+}
+
+/* ============================================ */
+/* PLATOS */
+/* ============================================ */
+
+.dish-item {
+  margin-bottom: 12px;
+}
+
+.dish-item .input-group {
+  display: flex;
+  gap: 8px;
+}
+
+.dish-item input {
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 15px;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+  transition: all 0.3s ease;
+  flex: 1;
+}
+
+.dish-item input:focus {
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 4px rgba(212, 165, 116, 0.2);
+  outline: none;
+}
+
+.dish-item .btn-delete {
+  background: var(--primary);
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+}
+
+.dish-item .btn-delete:hover {
+  background: var(--primary-dark);
+  transform: scale(1.1);
+}
+
+.dish-item .btn-delete i {
+  font-size: 1.1em;
+}
+
+.add-dish-btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1.5em;
+  width: 100%;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(139, 69, 19, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.add-dish-btn:hover {
+  background: var(--primary-dark);
+  transform: scale(1.05);
+}
+
+.add-dish-btn i {
+  font-size: 0.8em;
+}
+
+/* ============================================ */
+/* NOTAS */
+/* ============================================ */
+
+.notes-section {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  border: 3px solid var(--accent);
+  border-radius: 20px;
+  padding: clamp(20px, 3vw, 25px);
+  margin-top: 30px;
+}
+
+.notes-section h3 {
+  color: var(--primary-dark);
+  font-weight: 800;
+  margin-bottom: 15px;
+  font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.notes-section h3 i {
+  font-size: 1.2em;
+}
+
+.notes-section textarea {
+  border: 2px solid var(--accent);
+  border-radius: 12px;
+  padding: 15px;
+  min-height: 120px;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+  width: 100%;
+  transition: all 0.3s ease;
+  resize: vertical;
+}
+
+.notes-section textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(139, 69, 19, 0.1);
+  outline: none;
+}
+
+/* ============================================ */
+/* ESTILOS DEL PDF */
+/* ============================================ */
+
+.pdf-container {
+  display: none;
+  width: 210mm;
+  height: 297mm;
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.pdf-page {
+  width: 100%;
+  height: 100%;
+  background: #faf8f3;
+  padding: 10mm 12mm;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.pdf-header-section {
+  text-align: center;
+  margin-bottom: 5mm;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.pdf-restaurant-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4mm;
+  padding-bottom: 3mm;
+  border-bottom: 2px solid #d4a574;
+}
+
+.pdf-logo-text {
+  flex: 1;
+  text-align: left;
+}
+
+.restaurant-name {
+  font-family: "Impact", "Arial Black", sans-serif;
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #2c2416;
+  margin: 0;
+  line-height: 1.2;
+  font-style: italic;
+}
+
+.restaurant-subtitle {
+  font-family: "Georgia", serif;
+  font-size: 0.85em;
+  color: #8b6f47;
+  font-style: italic;
+  margin: 2mm 0 1mm 0;
+}
+
+.restaurant-description {
+  font-size: 0.7em;
+  color: #555;
+  margin: 1mm 0;
+  line-height: 1.3;
+}
+
+.restaurant-contact {
+  font-size: 0.75em;
+  color: #2c2416;
+  font-weight: bold;
+  margin: 1mm 0 0 0;
+}
+
+.pdf-logo-image {
+  flex: 0 0 auto;
+  margin-left: 10mm;
+}
+
+.pdf-logo-image img {
+  max-width: 120px;
+  max-height: 120px;
+  object-fit: contain;
+}
+
+.pdf-main-title {
+  text-align: center;
+  margin-top: 3mm;
+  padding-top: 3mm;
+  border-top: 2px solid #d4a574;
+}
+
+.pdf-main-title h1 {
+  font-family: "Georgia", serif;
+  font-size: 2em;
+  font-weight: bold;
+  color: #2c2416;
+  margin: 0;
+  line-height: 1;
+}
+
+.pdf-date-range {
+  color: #d4a574;
+  font-size: 0.9em;
+  font-weight: bold;
+  margin-top: 2mm;
+  letter-spacing: 1px;
+}
+
+.pdf-main-title .subtitle {
+  color: #d4a574;
+  font-size: 1em;
+  font-style: italic;
+  margin-top: 2mm;
+}
+
+.pdf-main-title .stars {
+  color: #d4a574;
+  font-size: 0.8em;
+  margin-top: 2mm;
+}
+
+.pdf-content-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.pdf-meals-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6mm;
+  margin-bottom: 5mm;
+}
+
+.pdf-section {
+  page-break-inside: avoid;
+}
+
+.pdf-section-title {
+  font-family: "Georgia", serif;
+  font-size: 1.5em;
+  color: #d4a574;
+  font-style: italic;
+  margin-bottom: 3mm;
+  padding-bottom: 2mm;
+  border-bottom: 2px solid #d4a574;
+  text-align: center;
+}
+
+.pdf-days-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3mm;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.pdf-day-item {
+  background: white;
+  padding: 3mm;
+  border-radius: 3mm;
+  border: 1.5px solid #e0d5c7;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.pdf-day-title {
+  font-family: "Georgia", serif;
+  font-size: 0.85em;
+  color: #2c2416;
+  font-weight: bold;
+  margin-bottom: 2mm;
+  padding-bottom: 1.5mm;
+  border-bottom: 1.5px solid #d4a574;
+  text-align: center;
+}
+
+.pdf-dish-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.pdf-dish-list li {
+  color: #555;
+  font-size: 0.7em;
+  line-height: 1.4;
+  padding-left: 3.5mm;
+  position: relative;
+  margin-bottom: 1.5mm;
+  text-align: left;
+  word-wrap: break-word;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.pdf-dish-list li::before {
+  content: "•";
+  color: #d4a574;
+  font-size: 1.3em;
+  position: absolute;
+  left: 0.5mm;
+  top: -1px;
+}
+
+.pdf-footer-notes {
+  background: #fff9e6;
+  border: 1px solid #d4a574;
+  border-radius: 2mm;
+  padding: 3mm 4mm;
+  margin-top: auto;
+}
+
+.pdf-footer-notes h3 {
+  font-family: "Georgia", serif;
+  color: #8b6f47;
+  font-size: 1em;
+  margin-bottom: 2mm;
+  text-align: center;
+  font-weight: bold;
+}
+
+.pdf-footer-notes p {
+  color: #555;
+  line-height: 1.4;
+  margin: 1mm 0;
+  font-size: 0.75em;
+}
+
+.pdf-footer {
+  text-align: center;
+  margin-top: 3mm;
+  padding-top: 2mm;
+  border-top: 1px solid #d4a574;
+}
+
+.pdf-footer p {
+  color: #8b6f47;
+  font-style: italic;
+  margin: 1mm 0;
+  font-size: 0.85em;
+}
+
+/* ============================================ */
+/* RESPONSIVE */
+/* ============================================ */
+
+@media (max-width: 768px) {
+  .control-panel {
+    padding: 20px;
+  }
+
+  .meal-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .delete-meal-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .pdf-days-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .main-header {
+    padding: 20px 0;
+  }
+
+  .week-navigation {
+    padding: 15px;
+  }
+
+  .date-section,
+  .firebase-buttons {
+    padding: 15px;
+  }
+
+  .meal-section {
+    padding: 15px;
+  }
+
+  .day-column {
+    padding: 15px;
+  }
+}
+
+/* ============================================ */
+/* AJUSTES PARA ICONOS */
+/* ============================================ */
+
+.btn i {
+  transition: transform 0.3s ease;
+}
+
+.btn:hover i {
+  transform: scale(1.1);
+}
+
+/* Asegurar que los botones no se deformen en móviles */
+@media (max-width: 768px) {
+  .action-buttons .row > div,
+  .firebase-buttons .row > div {
+    margin-bottom: 10px;
+  }
+
+  .action-buttons .row > div:last-child,
+  .firebase-buttons .row > div:last-child {
+    margin-bottom: 0;
+  }
+}

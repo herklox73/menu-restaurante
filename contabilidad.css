@@ -1,0 +1,434 @@
+/* ============================================ */
+/* NAVEGACIÓN */
+/* ============================================ */
+
+.navbar {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--dark) 100%);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: white !important;
+}
+
+.navbar-brand i {
+  margin-right: 8px;
+  font-size: 1.4em;
+}
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.2);
+}
+
+.nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-weight: 600;
+  padding: 10px 20px !important;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-link:hover {
+  color: white !important;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.nav-link.active {
+  color: white !important;
+  background: var(--primary);
+}
+
+.nav-link i {
+  font-size: 1.2em;
+}
+
+/* ============================================ */
+/* SECCIONES DE CONTENIDO */
+/* ============================================ */
+
+.content-section {
+  animation: fadeIn 0.5s ease;
+  padding-bottom: 40px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================ */
+/* PANEL DE CONTABILIDAD */
+/* ============================================ */
+
+.contabilidad-panel {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  padding: clamp(20px, 4vw, 35px);
+  margin-bottom: 30px;
+}
+
+.contabilidad-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid var(--secondary);
+}
+
+.contabilidad-header h2 {
+  color: var(--primary-dark);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.contabilidad-header h2 i {
+  margin-right: 15px;
+  color: var(--primary);
+}
+
+.contabilidad-header p {
+  color: var(--accent);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  margin: 0;
+}
+
+/* ============================================ */
+/* RESUMEN FINANCIERO */
+/* ============================================ */
+
+.financial-summary {
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+  border-radius: 15px;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 5px 20px rgba(139, 69, 19, 0.2);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.summary-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(139, 69, 19, 0.3);
+}
+
+.summary-card i {
+  font-size: 3rem;
+  color: white;
+  opacity: 0.9;
+}
+
+.summary-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.summary-label {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.summary-value {
+  color: white;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 800;
+}
+
+.card-income {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.card-expense {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+.card-profit {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+}
+
+/* ============================================ */
+/* FORMULARIO DE REGISTRO */
+/* ============================================ */
+
+.registro-card {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  border: 2px solid var(--accent);
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.registro-card h4 {
+  color: var(--primary-dark);
+  font-weight: 800;
+  margin-bottom: 20px;
+  font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.registro-card h4 i {
+  font-size: 1.2em;
+}
+
+.registro-card .form-label {
+  color: var(--primary-dark);
+  font-weight: 700;
+  font-size: clamp(0.85rem, 2vw, 0.9rem);
+  margin-bottom: 8px;
+}
+
+.registro-card .form-control {
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.registro-card .form-control:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(139, 69, 19, 0.1);
+  outline: none;
+}
+
+.btn-add-transaccion {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-add-transaccion:hover {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--dark) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
+}
+
+/* ============================================ */
+/* TABLA DE TRANSACCIONES */
+/* ============================================ */
+
+.transactions-card {
+  background: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.transactions-card h4 {
+  color: var(--primary-dark);
+  font-weight: 800;
+  margin-bottom: 20px;
+  font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-export-excel {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.btn-export-excel:hover {
+  background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(5, 150, 105, 0.3);
+}
+
+.table-responsive {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table {
+  margin-bottom: 0;
+}
+
+.table thead {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+}
+
+.table thead th {
+  border: none;
+  padding: 15px;
+  font-weight: 700;
+  text-align: center;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+}
+
+.table tbody td {
+  padding: 15px;
+  text-align: center;
+  vertical-align: middle;
+  font-weight: 600;
+  color: #374151;
+  font-size: clamp(0.85rem, 2vw, 0.9rem);
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #f9fafb;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #fef3c7;
+}
+
+.no-data td {
+  padding: 40px !important;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.no-data i {
+  font-size: 2em;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.btn-delete-transaction {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.85rem;
+}
+
+.btn-delete-transaction:hover {
+  background: var(--primary-dark);
+  transform: scale(1.05);
+}
+
+/* ============================================ */
+/* RESPONSIVE */
+/* ============================================ */
+
+@media (max-width: 768px) {
+  .summary-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .summary-card i {
+    font-size: 2.5rem;
+  }
+
+  .registro-card {
+    padding: 20px;
+  }
+
+  .transactions-card {
+    padding: 15px;
+  }
+
+  .btn-export-excel {
+    width: 100%;
+    justify-content: center;
+    margin-top: 15px;
+  }
+
+  .table thead th,
+  .table tbody td {
+    padding: 10px 5px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .financial-summary .col-md-4 {
+    margin-bottom: 15px;
+  }
+
+  .navbar-nav {
+    padding: 15px 0;
+  }
+
+  .nav-link {
+    margin: 5px 0;
+  }
+}
+
+/* ============================================ */
+/* ANIMACIONES */
+/* ============================================ */
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.table tbody tr {
+  animation: slideIn 0.3s ease;
+}

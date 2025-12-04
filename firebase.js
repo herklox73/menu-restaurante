@@ -4,12 +4,12 @@ import { getFirestore } from "firebase/firestore";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyABbzOdzossNVa1Ye3b5JQejN8YZJo8Zb0",
-  authDomain: "restaurante-menu-740ab.firebaseapp.com",
+  apiKey: "",
+  authDomain: "",
   projectId: "restaurante-menu-740ab",
-  storageBucket: "restaurante-menu-740ab.firebasestorage.app",
+  storageBucket: "",
   messagingSenderId: "604134962638",
-  appId: "1:604134962638:web:ea04241429e4e69ac3a79f",
+  appId: "",
 };
 
 // Initialize Firebase

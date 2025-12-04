@@ -6,9 +6,9 @@ import { getFirestore } from "firebase/firestore";
 const firebaseConfig = {
   apiKey: "",
   authDomain: "",
-  projectId: "restaurante-menu-740ab",
+  projectId: "",
   storageBucket: "",
-  messagingSenderId: "604134962638",
+  messagingSenderId: "",
   appId: "",
 };
 
